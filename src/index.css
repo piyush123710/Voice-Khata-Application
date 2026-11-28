@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-main: #FAF8F3;
+    --text-main: #1A1A1A;
+    --primary: #0F5132;
+    --primary-hover: #0a3622;
+    --accent: #F59E0B;
+    --accent-hover: #d97706;
+    --card-bg: #FFFFFF;
+    --border-subtle: rgba(15, 81, 50, 0.12);
+  }
+
+  .dark {
+    --bg-main: #0b1310;
+    --text-main: #F3F4F6;
+    --primary: #10B981;
+    --primary-hover: #059669;
+    --accent: #F59E0B;
+    --accent-hover: #D97706;
+    --card-bg: #111e19;
+    --border-subtle: rgba(255, 255, 255, 0.1);
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s infinite ease-in-out;
+}
+
+@keyframes bounce-short {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.animate-bounce-short {
+  animation: bounce-short 0.4s ease-in-out;
+}

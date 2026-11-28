@@ -1,0 +1,10 @@
+{
+  "name": "Voice Khata",
+  "description": "Voice-first digital udhaar notebook for Indian kirana shopkeepers in Hindi and Hinglish.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
